@@ -8,7 +8,7 @@
 
   <!-- ★⑥ OGP：SNS や LINE でシェアされた時のカード。URL は https:// から全部書く
        「ユーザー名」を自分の GitHub のユーザー名に変える！ -->
-  <meta property="og:title" content="わたしのおすすめスポット：首里城公園">
+  <meta property="og:title" content="わたしのおすすめスポット：川平湾">
   <meta property="og:description" content="石垣島ならではの絶景の海を堪能できる川平湾について紹介します。地図・動画・お問い合わせフォームつき。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://itc-n26004.github.io/ch07/">
@@ -42,7 +42,7 @@
         </table>
         <!-- ★② Google マップ →「共有」→「地図を埋め込む」→「HTML をコピー」して、ここに貼る -->
         <div class="map">
-          <iframe src="<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7263.670351317664!2d124.14397199999999!3d24.456503199999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x345fddee11d073ab%3A0x9af89d9f1b1f5cf1!2z5bed5bmz5rm-!5e0!3m2!1sja!2sjp!4v1796612333131!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="川平湾の地図"></iframe>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7263.670351317664!2d124.14397199999999!3d24.456503199999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x345fddee11d073ab%3A0x9af89d9f1b1f5cf1!2z5bed5bmz5rm-!5e0!3m2!1sja!2sjp!4v1796612333131!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="川平湾の地図"></iframe>
         </div>
       </div>
     </section>
@@ -51,7 +51,7 @@
       <h2>動画で見る</h2>
       <!-- ★③ YouTube →「共有」→「埋め込む」→「コピー」して、ここに貼る -->
       <div class="video">
-        <iframe width="560" height="315" src="<iframe width="560" height="315" src="https://www.youtube.com/embed/GcQGdH-zUUQ?si=fPDzReiDHZkQ01gq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>" title="石垣の観光名所の紹介＠川平湾" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/GcQGdH-zUUQ?si=fPDzReiDHZkQ01gq" title="石垣島の観光名所の紹介＠川平湾" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
       <p class="note">動画：石垣市公式観光情報チャンネル「八重山の名曲で巡る石垣島観光名所＠川平湾」</p>
     </section>
@@ -59,21 +59,32 @@
     <section>
       <h2>お問い合わせ</h2>
       <!-- ★④ 03-form で作ったフォームを持ってきてOK -->
-      <form class="contact" action="thanks.html" method="get">
+      <form action="thanks.html" method="get">
         <label for="name">お名前</label>
-        <input type="text" id="name" name="name" required>
+        <input id="name" type="text" name="name" placeholder="例：大本真奈美" required>
 
         <label for="email">メールアドレス</label>
-        <input type="email" id="email" name="email" required>
+        <input id="email" type="email" name="email" placeholder="例：example@mail.com" required>
 
-        <label for="message">メッセージ</label>
-        <textarea id="message" name="message" rows="5"></textarea>
+        <label for="question">ご質問内容</label>
+        <select id="question" name="question">
+            <option value="item">サイトについて</option>
+            <option value="shop">観光地について</option>
+            <option value="other">その他</option>
+        </select>
+
+        <label for="message">ご意見・ご質問</label>
+        <textarea id="message" name="message"></textarea>
+
+        <label class="check">
+            <input type="checkbox" name="agree" value="yes" required> 個人情報の取り扱いに同意する
+        </label>
 
         <button type="submit">送信する</button>
-      </form>
+    </form>
 
       <!-- ★⑤ mailto：押すとメールアプリが開く。example.com は「例」専用のドメインなので、実際には届かない -->
-      <p class="mail">メールでも受け付けています：<a class="btn" href="mailto:info@example.com?subject=おすすめスポットについて">メールで問い合わせる</a></p>
+      <p class="mail">メールでも受け付けています：<a class="btn" href="mailto:info@example.com?subject=石垣島の観光について">メールで問い合わせる</a></p>
     </section>
   </main>
 
