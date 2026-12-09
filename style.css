@@ -1,6 +1,6 @@
 :root {
-  --main-color: #b91c1c;   /* 首里城の赤 */
-  --bg-color: #fff8f0;
+  --main-color: #87ceeb;   /* 首里城の赤 */
+  --bg-color: #e0f7fa;
   --text-color: #222222;
 }
 
@@ -19,23 +19,29 @@ body {
 .site-header,
 .site-footer {
   background-color: var(--main-color);
-  color: #ffffff;
+  color: #0f172a;
   text-align: center;
-  padding: 24px 16px;
+  padding: 30px 16px;
 }
 .site-header h1 {
   margin: 0;
   font-size: clamp(1.5rem, 6vw, 2.2rem); /* 画面が狭いほど小さく */
 }
 .site-header p {
-  margin: 4px 0 0;
+  margin: 16px 0 0;
 }
 
 /* ★⑦ 穴埋め：ヘッダーに背景画像（images/cover.webp）を設定してみよう
    ここは自分で書く！ ヒントは教科書 p.277（7-2「CSSで装飾しよう」） */
 .site-header {
+    background-image: url("cropNKJ56_taketomishimanoumitosora (1).jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 
+    height: 300px;
 }
+
 
 .container {
   max-width: 800px;
@@ -71,68 +77,88 @@ h2 {
 .video iframe {
   display: block;
   width: 100%;
-  height: auto;
+  max-width: 100%;
+  box-sizing: border-box;
 }
+
 .map iframe {
   aspect-ratio: 4 / 3;
+  height: auto;
 }
 .video iframe {
   aspect-ratio: 16 / 9;
+  height: auto;
 }
 
 .note {
-  font-size: 0.85em;
+  font-size: 0.9em;
   color: #666666;
+  line-height: 1.6;
 }
 
 /* ===== お問い合わせフォーム ===== */
 
-/* お問い合わせフォームの改行 */
-.contact label {
-    display: block;
-    margin-top: 15px;
+body {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 16px;
+    font-family: sans-serif;
+    color: #333;
 }
 
-.contact input,
-.contact select,
-.contact textarea {
+h1 {
+    padding-bottom: 8px;
+    border-bottom: 3px solid #2b7bb9;
+}
+
+/* 項目名は1行ずつ */
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+/* 入力欄共通の装飾 */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    box-sizing: border-box;    /* padding を含めて 100% にする */
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+textarea {
+    height: 150px;
+}
+
+/* 同意のチェックは太字にしない */
+label.check {
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+button {
     display: block;
     width: 100%;
-    max-width: 500px;
     box-sizing: border-box;
-    margin-top: 5px;
-}
-
-/* チェックボックス */
-.contact input[type="checkbox"] {
-    display: inline-block;
-    width: auto;
-}
-
-/* 送信ボタン */
-.contact button {
-    display: block;
-    margin-top: 20px;
-}
-
-
-.btn {
-    display: inline-block;
-    margin-top: 16px;
-    padding: 10px 32px;
-    font-size: 1em;
-    color: #ffffff;
-    background: var(--main-color);
+    padding: 14px;
     border: none;
-    border-radius: 4px;
+    border-radius: 6px;
+    background: #2b7bb9;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
     cursor: pointer;
-    text-decoration: none;
 }
 
-.mail {
-    margin-top: 24px;
+button:hover {
+    opacity: 0.8;
 }
-
 
 /* ===== PC（幅 800px 以上）では、表と地図を横並びに ===== */
 @media (min-width: 800px) {
