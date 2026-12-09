@@ -15,6 +15,6 @@
 3. 「★」の場所を自分のおすすめスポットに変える（**★⑦ 背景画像は穴埋め**。自分で書く）
 4. `git add .` → `git commit -m "…"` → `git push`
 5. 自分の Fork の **Settings → Pages** で `main` / `/(root)` を選んで Save → 公開
-6. 自分の Fork の **Contribute → Open pull request** で、先生のリポジトリにプルリクエスト（＝提出）
+6. Classroom に **URL を2つ** 提出（自分の Fork `https://github.com/自分のユーザー名/ch07` と、公開ページ `https://自分のユーザー名.github.io/ch07/`）
 
 見本の完成形：https://itc-kondo.github.io/class-materials/demo/media-sample/
